@@ -9,5 +9,5 @@ series of established regulations regarding contributed code, as follows:
 2) All contributions must be source, without any binaries, and asserted as such
    upon submission.
 
-3) The priorities of the code are safety first and foremost, propriety second,
-   and clarity third.
+3) The priorities of the code are safety first and foremost, propriety
+   (properly done, not just 'quick hacks') second, and clarity third.
