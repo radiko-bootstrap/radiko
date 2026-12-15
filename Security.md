@@ -37,7 +37,7 @@ must be treated as having its highest potential severity.
 Any bug within Radiko may be publicly disclosed three months after the date of
 its responsible disclosure to the Radiko project, regardless of its status.
 Prior to this deadline, any disclosed-to party may request an extension of up
-to 60 days. If the discloser agrees to that extension, they must notify all
-disclosed-to parties of the new timeline and all must honor it. If the
-discloser does not agree, they must explicitly inform the requester of their
+to 60 days. If the discloser agrees to that extension, all disclosed-to parties
+must be notified of the new timeline and all must honor it. If the discloser
+does not agree, they must explicitly inform the requester of their
 disagreement.
