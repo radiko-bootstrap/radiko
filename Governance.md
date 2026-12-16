@@ -1,12 +1,13 @@
 # Radiko Governance
 
-The Radiko project is governed by two administrators, `kayabaNerve`
-(`@kayabaNerve:matrix.org`) and `syntheticbird`
-(`@syntheticbird:monero.social`). Upon their disagreement, `boog900` serves as
-tie-breaker regarding decisions. The tie-breaker may also serve in-place of
-where an administrator is needed, yet should only do so if the administrators
-are in extended disagreement or one administrator has become unavailable for a
-non-trivial amount of time.
+The Radiko project is governed by three administrators,
+`kayabaNerve` (`@kayabaNerve:matrix.org`),
+`syntheticbird` (`@syntheticbird:monero.social`),
+and `tobtoht` (`@tobtoht:monero.social`). For decisions, majority agreement is
+sufficient unless otherwise stated. For decisions which are stated to require
+greater than simple-majority agreement, maintainers which have been unavailable
+for an extended amount of time MAY be excluded if the remaining maintainers
+unilaterally agree.
 
 The Code of Conduct, Contributing guide, Security policy, and Governance rules
 (collectively the "governance documents") are to be followed at all times.
